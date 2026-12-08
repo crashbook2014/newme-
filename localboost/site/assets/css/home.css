@@ -375,6 +375,11 @@ footer nav{flex-wrap:wrap;gap:8px 16px}
 .aicard .ai-lead{font-family:var(--f-display);font-weight:700;font-size:20px;line-height:1.5;margin:4px 0 0}
 [dir=ltr] .aicard .ai-lead{font-family:var(--f-latin)}
 .aicard .ai-body{color:#cdd8e8;font-size:16px;margin:4px 0 0;max-width:46em}
+.aicard .ai-exl{margin:14px 0 0;font-size:13px;font-weight:700;color:#b8c4d6}
+.aicard .ai-ex{list-style:none;padding:0;margin:6px 0 2px;display:flex;flex-wrap:wrap;gap:8px}
+.aicard .ai-ex li{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:6px 14px;font-size:14px;color:#e3eaf4}
+.aicard .ai-ex li b{color:var(--yellow);font-weight:700}
+.aicard .ai-ex li:last-child{border-style:dashed;border-color:rgba(255,211,50,.5)}
 .aicard .ai-got{align-self:flex-start;margin:14px 0 0;background:rgba(255,211,50,.14);color:var(--yellow);border-radius:12px;padding:6px 14px;font-weight:700;font-size:15px}
 .aicard .ai-list{list-style:none;padding:0;margin:6px 0 6px;font-size:16px;color:#e3eaf4}
 .aicard .ai-list li{display:flex;gap:10px;align-items:flex-start;margin:7px 0}
