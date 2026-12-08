@@ -364,3 +364,25 @@ footer nav a{margin-inline-start:4px}
 .more-link{text-align:center;margin:14px 0 0}
 .faq a{color:var(--orange);font-weight:700}
 footer nav{flex-wrap:wrap;gap:8px 16px}
+
+/* ===== v2026-12-08 · AI Foundation section (#ai) ===== */
+.iso{unicode-bidi:isolate}
+.ai-sec{background:var(--paper)}
+.aicard{position:relative;max-width:920px;margin:0 auto;background:var(--navy);color:#fff;border-radius:24px;padding:36px 40px;border-inline-end:5px dashed var(--orange);display:flex;flex-direction:column;gap:8px;box-shadow:0 18px 50px rgba(2,39,84,.18)}
+.aicard h2{font-size:clamp(28px,3.6vw,40px);color:var(--yellow);margin-top:6px}
+.aicard .ai-en{font-size:.55em;color:#cdd8e8;font-weight:600}
+[dir=ltr] .aicard .ai-en .iso{font-family:var(--f-display)}
+.aicard .ai-lead{font-family:var(--f-display);font-weight:700;font-size:20px;line-height:1.5;margin:4px 0 0}
+[dir=ltr] .aicard .ai-lead{font-family:var(--f-latin)}
+.aicard .ai-body{color:#cdd8e8;font-size:16px;margin:4px 0 0;max-width:46em}
+.aicard .ai-got{align-self:flex-start;margin:14px 0 0;background:rgba(255,211,50,.14);color:var(--yellow);border-radius:12px;padding:6px 14px;font-weight:700;font-size:15px}
+.aicard .ai-list{list-style:none;padding:0;margin:6px 0 6px;font-size:16px;color:#e3eaf4}
+.aicard .ai-list li{display:flex;gap:10px;align-items:flex-start;margin:7px 0}
+.aicard .ai-list li::before{content:"";flex:none;width:18px;height:18px;margin-top:5px;border-radius:50%;background:var(--orange) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.3l2.6 2.6L12 5.6' stroke='white' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}
+.aicard .ai-note{margin:6px 0 0;font-size:15px;color:#cdd8e8}
+.aicard .btn{margin-top:18px;align-self:flex-start}
+.ai-soon{text-align:center;margin:18px auto 0;font-size:14px;font-weight:600;color:var(--soft)}
+@media (max-width:860px){.aicard{padding:28px 22px}}
+.nav ul a{white-space:nowrap}
+[dir=ltr] .nav ul{gap:18px;font-size:14px}
+@media (max-width:1100px){.nav ul{display:none}.nav .btn{margin-inline-start:auto}}
